@@ -1,0 +1,13 @@
+C:\Users\User\source\repos\Avtomobil İcarə Sistemi\Avtomobil İcarə Sistemi\bin\Debug\Avtomobil İcarə Sistemi.exe.config
+C:\Users\User\source\repos\Avtomobil İcarə Sistemi\Avtomobil İcarə Sistemi\bin\Debug\Avtomobil İcarə Sistemi.exe
+C:\Users\User\source\repos\Avtomobil İcarə Sistemi\Avtomobil İcarə Sistemi\bin\Debug\Avtomobil İcarə Sistemi.pdb
+C:\Users\User\source\repos\Avtomobil İcarə Sistemi\Avtomobil İcarə Sistemi\bin\Debug\Newtonsoft.Json.dll
+C:\Users\User\source\repos\Avtomobil İcarə Sistemi\Avtomobil İcarə Sistemi\bin\Debug\Newtonsoft.Json.xml
+C:\Users\User\source\repos\Avtomobil İcarə Sistemi\Avtomobil İcarə Sistemi\obj\Debug\Avtomobil İcarə Sistemi.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\Avtomobil İcarə Sistemi\Avtomobil İcarə Sistemi\obj\Debug\Avtomobil_İcarə_Sistemi.Form1.resources
+C:\Users\User\source\repos\Avtomobil İcarə Sistemi\Avtomobil İcarə Sistemi\obj\Debug\Avtomobil_İcarə_Sistemi.Properties.Resources.resources
+C:\Users\User\source\repos\Avtomobil İcarə Sistemi\Avtomobil İcarə Sistemi\obj\Debug\Avtomobil İcarə Sistemi.csproj.GenerateResource.cache
+C:\Users\User\source\repos\Avtomobil İcarə Sistemi\Avtomobil İcarə Sistemi\obj\Debug\Avtomobil İcarə Sistemi.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Avtomobil İcarə Sistemi\Avtomobil İcarə Sistemi\obj\Debug\Avtomobi.D94675E7.Up2Date
+C:\Users\User\source\repos\Avtomobil İcarə Sistemi\Avtomobil İcarə Sistemi\obj\Debug\Avtomobil İcarə Sistemi.exe
+C:\Users\User\source\repos\Avtomobil İcarə Sistemi\Avtomobil İcarə Sistemi\obj\Debug\Avtomobil İcarə Sistemi.pdb
